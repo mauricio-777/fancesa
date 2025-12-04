@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <title> Registro | Fancesa</title>
+  <meta name="theme-color" content="#">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <!-- Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700">
+  <link href="css/plugins.bundle.css" rel="stylesheet" type="text/css">
+  <link href="css/style.bundle.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" href="css/native-toast.css" type="text/css">
+  <link href="css/datatables.bundle.css" rel="stylesheet" type="text/css">
+
+  <!-- <link href="https://www.fancesa.info/_uxboot/assets/dist/css/select2.min.css" rel="stylesheet" type="text/css"/> -->
+
+
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB44qpW6o5wT8o0d_Zai3Hw1EKBGBNIwsc" async=""
+    defer=""></script>
+
+</head>
+<!--begin::Main-->
+
+<body>
+  <div class="d-flex flex-column flex-root">
+    <!--begin::Authentication - Multi-steps-->
+    <div class="d-flex flex-column flex-lg-row flex-column-fluid stepper stepper-pills stepper-column"
+      id="kt_create_account_stepper">
+      <!--begin::Aside-->
+      <div
+        class="d-flex flex-column flex-lg-row-auto justify-content-between positon-xl-relative min-w-300px w-xl-500px bg-lighten shadow-sm">
+        <!--begin::Wrapper-->
+        <div class="d-flex flex-column position-xl-fixed top-0 bottom-0 w-xl-600px scroll-y">
+          <br>
+          <div class="d-flex flex-row-fluid flex-column align-items-center">
+
+            <a href="https://www.fancesa.info/" class="">
+              <img alt="Logo" src="images/logo.png" class="h-100px">
+            </a>
+            <!--end::Logo-->
+            <br>
+            <div class="stepper-nav">
+              <!--begin::Step 1-->
+              <div class="stepper-item current" data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-35px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon rounded-circle w-35px h-35px">
+                  <i class="stepper-check fas fa-check"></i>
+                  <span class="stepper-number">1</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                  <h3 class="stepper-title">Seleccionar Ciudad</h3>
+                  <div class="stepper-desc fw-bold">Configure los detalles del Pedido</div>
+                </div>
+                <!--end::Label-->
+              </div>
+              <!--end::Step 1-->
+              <!--begin::Step 2-->
+              <div class="stepper-item" data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line rounded-circle w-35px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon rounded-circle w-35px h-35px">
+                  <i class="stepper-check fas fa-check"></i>
+                  <span class="stepper-number">2</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                  <h3 class="stepper-title">Información Pedido</h3>
+                  <div class="stepper-desc fw-bold">Información relacionada con su Pedido</div>
+                </div>
+                <!--end::Label-->
+              </div>
+
+              <div class="stepper-item" data-kt-stepper-element="nav">
+                <!--begin::Line-->
+                <div class="stepper-line w-35px"></div>
+                <!--end::Line-->
+                <!--begin::Icon-->
+                <div class="stepper-icon rounded-circle w-35px h-35px">
+                  <i class="stepper-check fas fa-check"></i>
+                  <span class="stepper-number">3</span>
+                </div>
+                <!--end::Icon-->
+                <!--begin::Label-->
+                <div class="stepper-label">
+                  <h3 class="stepper-title">Registro Completo</h3>
+                  <div class="stepper-desc fw-bold">Ok, estamos aquí</div>
+                </div>
+                <!--end::Label-->
+              </div>
+              <!--end::Step 5-->
+            </div>
+            <!--end::Nav-->
+          </div>
+          <!--end::Header-->
+          <!--begin::Illustration-->
+          <div
+            class="d-flex flex-row-auto bgi-no-repeat bgi-position-x-center bgi-size-contain bgi-position-y-bottom min-h-125px min-h-lg-250px mh-250px"
+            style="background-image: url(images/6.png)"></div>
+          <!--end::Illustration-->
+        </div>
+        <!--end::Wrapper-->
+      </div>
+
+
+
+
+      <div class="d-flex flex-column flex-lg-row-fluid py-10">
+        <!--begin::Content-->
+        <div class="d-flex flex-center flex-column flex-column-fluid">
+          <!--begin::Wrapper-->
+          <div class="w-lg-700px p-10 p-lg-15 mx-auto">
+            <!--begin::Form-->
+            <div class="my-auto pb-5" id="kt_create_account_form">
+              <!--begin::Step 1-->
+              <div class="current" data-kt-stepper-element="content">
+                <!--begin::Wrapper-->
+                <div class="w-100">
+                  <div class="text-center mb-10">
+                    <h1 class="text-dark mb-3">Pedido</h1>
+                    <div class="text-gray-400 fw-bold fs-4">https://www.fancesa.info/
+                    </div>
+                    <br>
+                    <div class="text-primary fw-bold fs-4" id="nuser3"></div>
+                  </div>
+                  <div class="pb-10 pb-lg-15">
+                    <!--begin::Title-->
+                    <h2 class="fw-bolder text-dark">Seleccione la ciudad</h2>
+                    <!--end::Title-->
+                    <!--begin::Notice-->
+                    <div class="text-muted fw-bold fs-6">Si necesita ayuda, consulte a
+                      <a href="https://wa.me/59172877666" class="link-primary fw-bolder">72877666</a>.
+                    </div>
+                  </div>
+
+                  <div class="fv-row">
+                    <!--begin::Row-->
+                    <div class="row">
+
+                      <div class="row" id="lrubrosx">
+                      </div>
+
+                      <div class="text-center pt-15">
+                        <!-- 
+                 <button  type="submit" class="btn btn-lg btn-primary" >Continuar 
+                  <span class="svg-icon svg-icon-4 ms-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1" transform="rotate(-180 18 13)" fill="black" />
+                      <path d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z" fill="black" />
+                    </svg>
+                  </span>
+                </button> -->
+
+                        <button data-kt-stepper-action="next" style="display:none" id="lsiguiente" type="hidden"
+                          class="btn btn-lg btn-primary">Continue
+                          <span class="svg-icon svg-icon-4 ms-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none">
+                              <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1"
+                                transform="rotate(-180 18 13)" fill="black"></rect>
+                              <path
+                                d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                fill="black"></path>
+                            </svg>
+                          </span>
+                        </button>
+                      </div>
+
+                    </div>
+                    <!--end::Row-->
+                  </div>
+                  <!--end::Input group-->
+                </div>
+                <!--end::Wrapper-->
+              </div>
+
+              <div class="m-0" data-kt-stepper-element="content">
+                <!--begin::Wrapper-->
+                <div class="w-100">
+                  <!--begin::Heading-->
+                  <div class="pb-10 pb-lg-15">
+                    <!--begin::Title-->
+                    <h2 class="fw-bolder text-dark">Llenado de Pedido</h2>
+                    <!--end::Title-->
+                    <!--begin::Notice-->
+                    <div class="text-muted fw-bold fs-6">Si necesita más información, consulte la
+                      <a href="https://www.fancesa.info/" class="link-primary fw-bolder">página de ayuda</a>.
+                    </div>
+                  </div>
+                  <!--end::Heading-->
+                  <!--begin::Input group-->
+                  <div class="fv-row">
+                    <div class="row">
+                      <form onsubmit="icvalidate();return false">
+                        <input type="hidden" id="lprecio" value="0" name="">
+                        <div class="row">
+
+                          <div class="col-md-6">
+                            <div class="d-flex flex-column mb-7 fv-row">
+                              <label class="d-flex align-items-center fs-6 fw-bold form-label mb-2">
+                                <span class="required">Nombres <b class="text-danger" id="nnombre"></b></span>
+                                <i class="fas fa-exclamation-circle ms-2 fs-7"></i>
+                              </label>
+                              <input type="text" class="form-control form-control-solid" placeholder="Ingrese nombre"
+                                id="nombre">
+                            </div>
+
+                          </div>
+
+                          <div class="col-md-6">
+
+                            <div class="d-flex flex-column mb-7 fv-row">
+                              <label class="d-flex align-items-center fs-6 fw-bold form-label mb-2">
+                                <span class="required">Apellidos <b class="text-danger" id="napellido"></b></span>
+                                <i class="fas fa-exclamation-circle ms-2 fs-7"></i>
+                              </label>
+                              <input type="text" class="form-control form-control-solid" placeholder="Ingrese apellido"
+                                id="apellido">
+                            </div>
+
+
+                          </div>
+
+                          <div class="col-md-6">
+
+                            <div class="d-flex flex-column mb-7 fv-row">
+                              <label class="d-flex align-items-center fs-6 fw-bold form-label mb-2">
+                                <span class="required">Telefono/Whatsapp <b class="text-danger"
+                                    id="ntelefono"></b></span>
+                                <i class="fas fa-exclamation-circle ms-2 fs-7"></i>
+                              </label>
+                              <input type="number" class="form-control form-control-solid"
+                                placeholder="Ingrese telefono" id="telefono">
+                            </div>
+
+                          </div>
+
+                          <div class="col-md-6">
+                            <input type="hidden" id="ciudadx" name="">
+                            <div class="d-flex flex-column mb-7 fv-row">
+                              <label class="d-flex align-items-center fs-6 fw-bold form-label mb-2">
+                                <span class="required">Direccion de Entrega <b class="text-danger"
+                                    id="ndireccion"></b></span>
+                                <i class="fas fa-exclamation-circle ms-2 fs-7"></i>
+                              </label>
+                              <input type="text" class="form-control form-control-solid"
+                                placeholder="Ingrese direccion de entrega" id="direccion">
+                            </div>
+
+                          </div>
+                          <div class="col-md-12" id="registro">
+                            <label class="d-flex align-items-center fs-6 fw-bold form-label mb-2">
+                              <span class="required"> Cotizacion (Tipo de Cemento) <b class="text-danger"
+                                  id="npropro"></b></span> <i class="fas fa-exclamation-circle ms-2 fs-7"
+                                data-bs-toggle="tooltip" title="Ciudad"></i>
+                            </label>
+                            <div class="d-flex flex-column mb-7 fv-row">
+                              <select id="propro" onchange="productox();" class="form-select form-select-solid">
+
+                              </select>
+                            </div>
+                          </div>
+
+                          <div class="row" id="lproducto">
+
+                          </div>
+
+                          <button onclick="mapx();" class="btn btn-lg btn-light"> Seleccione zona de entrega
+                            <span class="svg-icon svg-icon-4 ms-1 fas fa-map-marker-alt">
+                            </span>
+                          </button>
+
+                          <span id="nmapx" class="text-danger"></span>
+                          <div class="col-md-12" id="mapx">
+
+                          </div>
+                          <br>
+                          <input type="hidden" id="longitud" name="">
+                          <input type="hidden" id="latitud" name="">
+                          <div class="col-md-12" id="registro">
+                            <div class="form-check form-check-custom form-check form-check-solid form-check-lg">
+                              <input class="form-check-input" type="checkbox" value="1" id="test">
+                              <label class="form-check-label" for="flexCheckboxLg">
+                                No soy un robot <span class="text-danger
+                          " id="nbot"></span>
+                              </label>
+                            </div>
+                          </div>
+
+
+
+                        </div>
+
+                        <div class="text-center pt-15">
+
+                          <button type="sumit" class="btn btn-lg btn-primary"> Realizar Pedido
+                            <span class="svg-icon svg-icon-4 ms-1">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none">
+                                <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1"
+                                  transform="rotate(-180 18 13)" fill="black"></rect>
+                                <path
+                                  d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                                  fill="black"></path>
+                              </svg>
+                            </span>
+                          </button>
+
+
+                        </div>
+
+                      </form>
+                    </div>
+                  </div>
+                  <!--end::Input group-->
+                </div>
+                <!--end::Wrapper-->
+              </div>
+              <!--end::Step 2-->
+              <!--begin::Step 3-->
+
+              <!--end::Step 3-->
+              <!--begin::Step 4-->
+
+              <!--end::Step 4-->
+
+              <div class="m-0" data-kt-stepper-element="content">
+                <!--begin::Wrapper-->
+                <div class="w-100">
+                  <!--begin::Heading-->
+                  <div class="pb-8 pb-lg-10">
+                    <!--begin::Title-->
+                    <h2 class="fw-bolder text-dark">¡Terminaste!
+                    </h2>
+                    <!--end::Title-->
+                    <!--begin::Notice-->
+                    <div class="text-muted fw-bold fs-6">Si necesita más información, por favor
+                      <a href="https://www.fancesa.info/" class="link-primary fw-bolder">Inicie sesión </a>.
+                    </div>
+                    <!--end::Notice-->
+                  </div>
+                  <!--end::Heading-->
+                  <!--begin::Body-->
+                  <div class="mb-0">
+                    <!--begin::Text-->
+                    <div class="fs-6 text-gray-600 mb-5">Su pedido esta en estado de espera, el encargado distribuidor
+                      respondera a su solicitud a la brevedad <br>
+
+                    </div>
+                    <div class="text-center">
+                      <a href="https://www.fancesa.info/" class="btn btn-sm btn-primary"> Finalizar Pedido !</a>
+                    </div>
+                    <br>
+                    <br>
+                    <!--end::Text-->
+                    <!--begin::Alert-->
+                    <!--begin::Notice-->
+                    <div class="notice d-flex bg-light-success rounded border-success border border-dashed p-6">
+                      <!--begin::Icon-->
+                      <!--begin::Svg Icon | path: icons/duotune/general/gen044.svg-->
+                      <span class="svg-icon svg-icon-2tx svg-icon-success me-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <rect opacity="0.3" x="2" y="2" width="20" height="20" rx="10" fill="black"></rect>
+                          <rect x="11" y="14" width="7" height="2" rx="1" transform="rotate(-90 11 14)" fill="black">
+                          </rect>
+                          <rect x="11" y="17" width="2" height="2" rx="1" transform="rotate(-90 11 17)" fill="black">
+                          </rect>
+                        </svg>
+                      </span>
+                      <!--end::Svg Icon-->
+                      <!--end::Icon-->
+                      <!--begin::Wrapper-->
+                      <div class="d-flex flex-stack flex-grow-1">
+                        <!--begin::Content-->
+                        <div class="fw-bold">
+                          <h4 class="text-gray-900 fw-bolder">Pedido Completado Felicidades!</h4>
+                          <div class="fs-6 text-gray-700">Se ha registrado sus datos correctamente
+                            <a href="#" class="fw-bolder">Inicie sesión para acceder a la plataforma</a>
+                          </div>
+                        </div>
+                        <!--end::Content-->
+                      </div>
+                      <!--end::Wrapper-->
+                    </div>
+                    <!--end::Notice-->
+                    <!--end::Alert-->
+                  </div>
+                  <!--end::Body-->
+                </div>
+                <!--end::Wrapper-->
+              </div>
+              <!--end::Step 5-->
+              <!--begin::Actions-->
+              <div class="d-flex flex-stack pt-15">
+                <div class="mr-2">
+                  <button type="button" class="btn btn-lg btn-light-primary me-3" data-kt-stepper-action="previous">
+                    <!--begin::Svg Icon | path: icons/duotune/arrows/arr063.svg-->
+                    <span class="svg-icon svg-icon-4 me-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect opacity="0.5" x="6" y="11" width="13" height="2" rx="1" fill="black"></rect>
+                        <path
+                          d="M8.56569 11.4343L12.75 7.25C13.1642 6.83579 13.1642 6.16421 12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75L5.70711 11.2929C5.31658 11.6834 5.31658 12.3166 5.70711 12.7071L11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25C13.1642 17.8358 13.1642 17.1642 12.75 16.75L8.56569 12.5657C8.25327 12.2533 8.25327 11.7467 8.56569 11.4343Z"
+                          fill="black"></path>
+                      </svg>
+                    </span>
+                    <!--end::Svg Icon-->Atras</button>
+
+                  <button data-kt-stepper-action="next" style="display:none" id="lsiguiente" type="hidden"
+                    class="btn btn-lg btn-primary">Continue
+                    <span class="svg-icon svg-icon-4 ms-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect opacity="0.5" x="18" y="13" width="13" height="2" rx="1" transform="rotate(-180 18 13)"
+                          fill="black"></rect>
+                        <path
+                          d="M15.4343 12.5657L11.25 16.75C10.8358 17.1642 10.8358 17.8358 11.25 18.25C11.6642 18.6642 12.3358 18.6642 12.75 18.25L18.2929 12.7071C18.6834 12.3166 18.6834 11.6834 18.2929 11.2929L12.75 5.75C12.3358 5.33579 11.6642 5.33579 11.25 5.75C10.8358 6.16421 10.8358 6.83579 11.25 7.25L15.4343 11.4343C15.7467 11.7467 15.7467 12.2533 15.4343 12.5657Z"
+                          fill="black"></path>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
+                <div>
+
+                </div>
+              </div>
+              <!--end::Actions-->
+            </div>
+            <!--end::Form-->
+          </div>
+          <!--end::Wrapper-->
+        </div>
+        <!--end::Content-->
+        <!--begin::Footer-->
+        <div class="d-flex flex-center flex-wrap fs-6 p-5 pb-0">
+          <!--begin::Links-->
+          <div class="d-flex flex-center fw-bold fs-6">
+            <span class="text-muted me-1"> Diseñado & Desarrollado por <a href="https://imd.bo/">Fancesa</a></span>
+          </div>
+          <!--end::Links-->
+        </div>
+        <!--end::Footer-->
+      </div>
+      <!--end::Body-->
+    </div>
+    <!--end::Authentication - Multi-steps-->
+  </div>
+
+
+
+
+
+  <div class="modal fade" id="adelante" tabindex="-1" aria-hidden="true">
+    <!--begin::Modal dialog-->
+    <div class="modal-dialog modal-sm  ">
+      <div class="modal-content">
+        <div class="modal-header">
+          <!--begin::Modal title-->
+          <h4 class="mb-0"></h4>
+          <!--end::Modal title-->
+          <!--begin::Close-->
+          <div class="btn btn-icon btn-sm btn-active-icon-primary" data-bs-dismiss="modal">
+            <!--begin::Svg Icon | path: icons/duotone/Interface/Close-Square.svg-->
+            <span class="svg-icon svg-icon-2x">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd"
+                  d="M2.36899 6.54184C2.65912 4.34504 4.34504 2.65912 6.54184 2.36899C8.05208 2.16953 9.94127 2 12 2C14.0587 2 15.9479 2.16953 17.4582 2.36899C19.655 2.65912 21.3409 4.34504 21.631 6.54184C21.8305 8.05208 22 9.94127 22 12C22 14.0587 21.8305 15.9479 21.631 17.4582C21.3409 19.655 19.655 21.3409 17.4582 21.631C15.9479 21.8305 14.0587 22 12 22C9.94127 22 8.05208 21.8305 6.54184 21.631C4.34504 21.3409 2.65912 19.655 2.36899 17.4582C2.16953 15.9479 2 14.0587 2 12C2 9.94127 2.16953 8.05208 2.36899 6.54184Z"
+                  fill="#12131A"></path>
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M8.29289 8.29289C8.68342 7.90237 9.31658 7.90237 9.70711 8.29289L12 10.5858L14.2929 8.29289C14.6834 7.90237 15.3166 7.90237 15.7071 8.29289C16.0976 8.68342 16.0976 9.31658 15.7071 9.70711L13.4142 12L15.7071 14.2929C16.0976 14.6834 16.0976 15.3166 15.7071 15.7071C15.3166 16.0976 14.6834 16.0976 14.2929 15.7071L12 13.4142L9.70711 15.7071C9.31658 16.0976 8.68342 16.0976 8.29289 15.7071C7.90237 15.3166 7.90237 14.6834 8.29289 14.2929L10.5858 12L8.29289 9.70711C7.90237 9.31658 7.90237 8.68342 8.29289 8.29289Z"
+                  fill="#12131A"></path>
+              </svg>
+            </span>
+            <!--end::Svg Icon-->
+          </div>
+          <!--end::Close-->
+        </div>
+
+        <div class="modal-body  ">
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <script src="js/plugins.bundle.js"></script>
+  <script src="js/scripts.bundle.js"></script>
+
+  <script src="js/native-toast.js"></script>
+
+
+  <script src="js/select2.min.js"></script>
+  <script src="js/create-account.js"></script>
+
+
+  <script type="text/javascript">
+
+  </script>
+
+  <script type="text/javascript">
+
+
+
+    function mapx() {
+
+      var mostrar = "  <br> <br> <div id='gmap_canvas' style='height:350px;width:100%;'></div> <br> <br>";
+      $("#mapx").html(mostrar);
+
+
+      if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(mostrarUbicacion);
+      }
+      function mostrarUbicacion(ubicacion) {
+        const lng = ubicacion.coords.longitude;
+        const lat = ubicacion.coords.latitude;
+
+        // console.log(lng);
+        //   console.log(lat);
+        $("#longitud").val(lng);
+        $("#latitud").val(lat);
+        cargar_mapa();
+
+
+      }
+
+    }
+
+  </script>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+
+  <script type="text/javascript">
+    // ==========================================
+    // 1. INICIALIZACIÓN
+    // ==========================================
+    $(document).ready(function () {
+      // Iniciar selector bonito
+      $('#propro').select2({
+        dropdownParent: $('#registro')
+      });
+
+      // Cargar ciudades al inicio
+      lciudades();
+    });
+
+    // ==========================================
+    // 2. FUNCIÓN DE MAPA (OPENSTREETMAP)
+    // ==========================================
+    var map; // Variable global para el mapa
+    var marker; // Variable para el marcador
+
+    function mapx() {
+      // 1. Crear el contenedor del mapa
+      var mostrar = "<br><h4 class='text-primary'>Haga clic en el mapa para marcar su ubicación:</h4><div id='gmap_canvas' style='height:350px;width:100%; border: 2px solid #ddd; border-radius: 8px;'></div><br>";
+      $("#mapx").html(mostrar);
+
+      // 2. Definir coordenadas iniciales (Sucre por defecto)
+      var lat_inicial = -19.0429;
+      var lng_inicial = -65.2554;
+
+      // Intentar obtener ubicación real del usuario
+      if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(function (position) {
+          inicializarMapa(position.coords.latitude, position.coords.longitude);
+        }, function () {
+          // Si el usuario niega permiso, carga Sucre
+          inicializarMapa(lat_inicial, lng_inicial);
+        });
+      } else {
+        inicializarMapa(lat_inicial, lng_inicial);
+      }
+    }
+
+    function inicializarMapa(lat, lng) {
+      // Esperar un poco para asegurar que el div existe
+      setTimeout(function () {
+        // Si ya existe mapa, lo limpiamos (aunque el html() lo borra, es seguridad)
+        if (map != undefined) { map.remove(); }
+
+        // Crear mapa con Leaflet (Gratis)
+        map = L.map('gmap_canvas').setView([lat, lng], 14);
+
+        // Cargar las "baldosas" del mapa
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Poner marcador inicial
+        colocarPin(lat, lng);
+
+        // EVENTO CLIC: Al hacer clic en el mapa
+        map.on('click', function (e) {
+          colocarPin(e.latlng.lat, e.latlng.lng);
+        });
+      }, 500);
+    }
+
+    function colocarPin(lat, lng) {
+      // Guardar en los inputs ocultos
+      $("#latitud").val(lat);
+      $("#longitud").val(lng);
+
+      // Mover o crear el marcador visual
+      if (marker) {
+        marker.setLatLng([lat, lng]);
+      } else {
+        marker = L.marker([lat, lng]).addTo(map);
+      }
+
+      // Mensaje opcional debajo del mapa
+      $("#nmapx").text("Ubicación seleccionada correctamente").removeClass("text-danger").addClass("text-success");
+    }
+
+    // ==========================================
+    // 3. CARGAR CIUDADES (CORREGIDO)
+    // ==========================================
+    function lciudades() {
+      // LISTA MANUAL EN ORDEN CORRECTO Y MAYÚSCULAS
+      var lista = [
+        { id: 7, nombre: "LA PAZ" },
+        { id: 8, nombre: "BENI" },
+        { id: 6, nombre: "ORURO" },
+        { id: 4, nombre: "COCHABAMBA" },
+        { id: 3, nombre: "POTOSI" },
+        { id: 2, nombre: "SANTA CRUZ" },
+        { id: 1, nombre: "SUCRE" },
+        { id: 5, nombre: "TARIJA" },
+        { id: 9, nombre: "PANDO" } // Agregué Pando por si acaso faltaba
+      ];
+
+      var tabla = "";
+
+      for (var i = 0; i < lista.length; i++) {
+        tabla += "<div class='col-md-4 '>";
+        tabla += "<a href='javascript:void(0);' onclick='dpvalidate(" + lista[i].id + ")'>";
+        tabla += "<div class='card p-7 d-flex align-items-center mb-10 shadow bg-white hover-elevate-up'>";
+        tabla += "<span class='d-block fw-bold text-start text-center'>";
+        tabla += "<span class='text-dark fw-bolder d-block fs-4 mb-2 text-uppercase'>" + lista[i].nombre + "</span>";
+        tabla += "</div></a></div>";
+      }
+
+      $("#lrubrosx").html(tabla);
+    }
+
+    // Avanzar al paso 2
+    function dpvalidate(id) {
+      $("#ciudadx").val(id);
+      lproducto(id);
+
+      // Forzar avance visual del Stepper
+      $('[data-kt-stepper-element="content"]').removeClass('current').hide();
+      $('[data-kt-stepper-element="content"]').eq(1).addClass('current').show(); // Mostrar formulario
+      $('.stepper-item').removeClass('current');
+      $('.stepper-item').eq(1).addClass('current');
+    }
+
+    // ==========================================
+    // 4. CARGAR PRODUCTOS (SIMULADO)
+    // ==========================================
+    function lproducto(id) {
+      // Datos simulados
+      var lista = [
+        { id_producto: 1, nombre: "Cemento Superior IP-40", precio: 50, codigo: "IP40", foto: "images/superior.jpg" },
+        { id_producto: 2, nombre: "Líder Superior IP-30", precio: 48, codigo: "IP30S", foto: "images/ip30lidersuperior.jpg" },
+        { id_producto: 3, nombre: "Líder IP-30", precio: 46, codigo: "IP30", foto: "images/ip30lider.jpg" }
+      ];
+
+      var tablapersona = "<option value='0' disabled selected>Seleccione Tipo Cemento</option>";
+
+      for (var i = 0; i < lista.length; i++) {
+        tablapersona += "<option value='" + lista[i].id_producto + "' data-precio='" + lista[i].precio + "' data-foto='" + lista[i].foto + "' data-codigo='" + lista[i].codigo + "'>" + lista[i].nombre + "</option>";
+      }
+      $("#propro").html(tablapersona);
+    }
+
+    // Dibujar detalle del producto seleccionado
+    function productox() {
+      var select = document.getElementById('propro');
+      var option = select.options[select.selectedIndex];
+
+      var nombre = option.text;
+      var precio = option.getAttribute('data-precio');
+      var foto = option.getAttribute('data-foto');
+      var codigo = option.getAttribute('data-codigo');
+
+      $("#lprecio").val(precio);
+
+      var html = "";
+      html += "<div class='card-body pt-4'><div class='table-responsive'><table class='table table-row-dashed table-row-gray-300 align-middle gs-0 gy-4 my-0'><thead><tr class='fs-7 fw-bolder text-gray-500 border-bottom-0'><th class='p-0 w-50px pb-1'>ITEM</th><th class='ps-0 min-w-140px'></th><th class='text-end min-w-140px p-0 pb-1'>PRECIO UNITARIO</th></tr></thead><tbody><tr>";
+      html += "<td><img src='" + foto + "' class='w-50px' alt='Img' onerror=\"this.src='https://via.placeholder.com/50'\"/></td>";
+      html += "<td class='ps-0'><a href='' class='text-gray-800 fw-bolder text-hover-primary mb-1 fs-6 text-start pe-0'>" + nombre + "</a><span class='text-gray-400 fw-bold fs-7 d-block text-start ps-0'>Código: #" + codigo + "</span></td>";
+      html += "<td><span class='text-danger fw-bolder d-block fs-6 ps-0 text-end'>Bs.- " + precio + "</span></td>";
+      html += "</tr></tbody></table></div></div>";
+
+      html += "<div class='col-md-6'><div class='d-flex flex-column mb-7 fv-row'><label class='d-flex align-items-center fs-6 fw-bold form-label mb-2'><span class='required'>Cantidad <b class='text-danger' id='ncantidad'></b></span></label><input type='number' min='1' oninput='tox()' class='form-control form-control-solid' placeholder='Ingrese cantidad' id='cantidad' value='1'/></div></div><div class='col-md-6' id='ltotal'></div>";
+
+      $("#lproducto").html(html);
+      tox(); // Calcular total inicial
+    }
+
+    // Calcular precio total
+    function tox() {
+      var precio = $("#lprecio").val();
+      var cantidad = document.getElementById("cantidad").value;
+      if (cantidad < 1) cantidad = 0;
+      var total = parseFloat(cantidad) * parseFloat(precio);
+      total = total.toFixed(2);
+      var mostrar = "<div class='text-center mb-10'> <h1 class='text-dark mb-3'>Precio Total</h1> <div class='text-dark fw-bold fs-4'> Bs.- " + total + "</div> </div>";
+      $("#ltotal").html(mostrar);
+    }
+
+    // ==========================================
+    // 5. VALIDACIÓN Y ENVÍO (SIMULADO)
+    // ==========================================
+    function icvalidate() {
+      var nombre = $("#nombre").val();
+      var apellido = $("#apellido").val();
+      var telefono = $("#telefono").val();
+      var direccion = $("#direccion").val();
+      var cantidad = $("#cantidad").val();
+      var producto = $("#propro").val();
+      var isChecked = document.getElementById('test').checked;
+      var lat = $("#latitud").val();
+
+      // Validaciones
+      if (nombre == "") { $("#nnombre").text("Requerido"); $("#nombre").focus(); return; } else { $("#nnombre").text(""); }
+      if (apellido == "") { $("#napellido").text("Requerido"); $("#apellido").focus(); return; } else { $("#napellido").text(""); }
+      if (telefono == "") { $("#ntelefono").text("Requerido"); $("#telefono").focus(); return; } else { $("#ntelefono").text(""); }
+      if (direccion == "") { $("#ndireccion").text("Requerido"); $("#direccion").focus(); return; } else { $("#ndireccion").text(""); }
+      if (producto == null || producto == 0) { $("#npropro").text("Seleccione un cemento"); return; } else { $("#npropro").text(""); }
+      if (cantidad == "" || cantidad < 1) { $("#ncantidad").text("Mínimo 1"); return; } else { $("#ncantidad").text(""); }
+
+      // Validar mapa
+      if (lat == "" || lat == 0) {
+        $("#nmapx").text("Por favor haga clic en el mapa para marcar la entrega").addClass("text-danger");
+        alert("Debe seleccionar una ubicación en el mapa");
+        return;
+      }
+
+      if (!isChecked) {
+        $("#nbot").text("Por favor marca la casilla");
+        return;
+      } else {
+        $("#nbot").text("");
+      }
+
+      // SIMULACIÓN DE ÉXITO
+      alert("PEDIDO RECIBIDO CORRECTAMENTE\n\nEste es un entorno de demostración.\nLos datos han sido validados pero no enviados al servidor central.");
+
+      // Ir al paso final
+      $('[data-kt-stepper-element="content"]').removeClass('current').hide();
+      $('[data-kt-stepper-element="content"]').eq(2).addClass('current').show();
+      $('.stepper-item').removeClass('current');
+      $('.stepper-item').eq(2).addClass('current');
+    }
+  </script>
+
+
+</body>
+
+</html>
